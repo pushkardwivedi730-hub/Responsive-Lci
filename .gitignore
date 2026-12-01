@@ -35,4 +35,6 @@ bundle.js
 # Build folders
 dist/
 build/
-```
+
+# Windows shortcuts
+*.lnk
